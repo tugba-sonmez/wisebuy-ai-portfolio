@@ -30,11 +30,13 @@ flowchart LR
     Repository --> DB[("SQLite")]
 ```
 
-## Uygulamadan ekran görüntüsü
+## Uygulamadan ekran görüntüleri
 
-![WiseBuy AI ana ekranında doğal dilde ürün arama alanı ve örnek sorgular](docs/ana-ekran.png)
+**Örnek analiz.** Kahve makinesi araması için fiyat teklifleri, skorlar, inceleme notları ve bir ürün alternatifi aynı ekranda. Görsel, yerelde çalışan arayüzden sentetik verilerle alındı.
 
-Yerelde çalışan React arayüzündeki arama ekranı.
+![WiseBuy AI analiz ekranı. Örnek satıcı teklifleri, ürün skorları, inceleme notları ve bir ürün alternatifi.](docs/analiz-sonuclari.png)
+
+[Ürün arama ekranını görüntüle](docs/ana-ekran.png).
 
 ## Yerelde çalıştırma
 
